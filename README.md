@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Bavya
 
-<!--
-**bavRaghu/bavRaghu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A fourth-year B.Tech student in Information Technology with a strong interest in software development, AI-driven systems, and building practical technology solutions. I enjoy exploring new ideas and working on systems that combine technical depth with real-world usability!
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### SmartCSP: CSP Generator, Tester, and Optimizer
+Web-based security analysis platform focused on automating the generation and validation of Content Security Policies (CSP). The system dynamically analyses website resource behaviour using Selenium-based browser automation and generates CSP configurations tailored to observed runtime activity. It also includes automated testing, reporting, and deployment workflows built using Flask, Docker, and Azure. [Link to Project](https://smartcsp-dev.azurewebsites.net/)
+
+### Resumenate: AI-Powered Resume Enhancer
+AI-powered resume optimisation platform designed to improve ATS compatibility and tailor resumes for specific job roles. The system analyses resumes against job descriptions, extracts ATS-focused keywords using NLP pipelines, and evaluates resume-role alignment through keyword matching techniques. It also integrates LLM-based resume enhancement and automated PDF generation to create professionally formatted resumes through a Flask-based web interface. [Link to Project](https://github.com/bavRaghu/Resumenate)
+
+### Customer Churn Predictor
+Machine learning-based churn prediction system developed to identify customers at risk of leaving a service platform. The project implements Logistic Regression and Random Forest models with automated preprocessing pipelines and achieved strong classification performance across evaluation metrics. An interactive Streamlit interface was developed to support real-time churn prediction based on customer attributes and behavioural inputs. [Link to Project](https://customers-churn-predictor.streamlit.app/)
+
+---
+
+## Connect
+
+- LinkedIn: [LinkedIn](https://www.linkedin.com/in/bavya-raghu/)
+- Email: [Email](bavya.raghu11@gmail.com)
